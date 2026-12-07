@@ -2,6 +2,11 @@
 
 Änderungen an YFTimeTracker aus Nutzersicht. Der jeweils oberste Abschnitt wird der App einmalig beim ersten Start nach einem Update als "Was ist neu"-Dialog angezeigt.
 
+## 1.14.1 – 2026-12-07
+- Behoben: Die Legende der Kalender-Heatmap zeigte noch die alten blauen Farben statt der orangen Abstufungen der Kästchen.
+- Behoben: Die Jahresauswahl der Kalender-Heatmap war leer, obwohl ein Jahr angezeigt wurde.
+- Verbessert: Schaltflächen, Auswahllisten und Schalter haben Namen, die Bildschirmleser vorlesen können.
+
 ## 1.14.0 – 2026-10-15
 - Neu: Amazon Games, itch.io und die Humble App werden erkannt. Darüber installierte Spiele landen beim ersten Start automatisch in der Bibliothek – wie bei den anderen Launchern rein lokal und ohne Anmeldung. Unter **Einstellungen → Tracking** steht, ob die drei Launcher gefunden wurden.
 - Neu: Bei GOG-Spielen füllt „Aus GOG Galaxy übernehmen“ in den Spieldetails die Basis-Spielzeit mit der Spielzeit, die GOG Galaxy auf diesem PC gespeichert hat. Wie bei Steam wird bereits hier erfasste Zeit abgezogen, und übernommen wird der Wert erst mit „Speichern“.
