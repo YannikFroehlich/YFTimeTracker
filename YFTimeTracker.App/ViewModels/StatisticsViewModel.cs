@@ -630,6 +630,8 @@ public sealed partial class StatisticsViewModel : ObservableObject
         HeatmapWeeks.Clear();
         HeatmapMonths.Clear();
         CalendarYears = calendar.AvailableYears;
+        // Eine neue Liste leert die Auswahl der ComboBox; erneut melden, damit das Jahr sichtbar bleibt.
+        OnPropertyChanged(nameof(SelectedCalendarYear));
 
         CalendarDescriptionText = $"Tägliche Spielzeit im Kalenderjahr {calendar.Year}";
         var yearStart = new DateOnly(calendar.Year, 1, 1);
