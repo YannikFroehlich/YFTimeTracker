@@ -2,10 +2,11 @@
 
 Änderungen an YFTimeTracker aus Nutzersicht. Der jeweils oberste Abschnitt wird der App einmalig beim ersten Start nach einem Update als "Was ist neu"-Dialog angezeigt.
 
-## 1.14.1 – 2026-12-07
+## 1.14.1 – 2026-12-09
 - Behoben: Die Legende der Kalender-Heatmap zeigte noch die alten blauen Farben statt der orangen Abstufungen der Kästchen.
 - Behoben: Die Jahresauswahl der Kalender-Heatmap war leer, obwohl ein Jahr angezeigt wurde.
 - Verbessert: Schaltflächen, Auswahllisten und Schalter haben Namen, die Bildschirmleser vorlesen können.
+- Verbessert: Aktuelle Versionen des Windows App SDK, der .NET-Laufzeitbibliotheken und der Protokollierung.
 
 ## 1.14.0 – 2026-10-15
 - Neu: Amazon Games, itch.io und die Humble App werden erkannt. Darüber installierte Spiele landen beim ersten Start automatisch in der Bibliothek – wie bei den anderen Launchern rein lokal und ohne Anmeldung. Unter **Einstellungen → Tracking** steht, ob die drei Launcher gefunden wurden.
