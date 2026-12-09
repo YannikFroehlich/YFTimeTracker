@@ -253,6 +253,7 @@
                                         <StackPanel Spacing="5">
                                             <TextBlock Style="{StaticResource YFMutedTextStyle}" Text="Launcher" />
                                             <ComboBox
+                                                AutomationProperties.Name="Launcher"
                                                 x:Name="GlobalSearchSourceFilter"
                                                 HorizontalAlignment="Stretch"
                                                 SelectedIndex="0"
@@ -276,6 +277,7 @@
                                         <StackPanel Spacing="5">
                                             <TextBlock Style="{StaticResource YFMutedTextStyle}" Text="Sessions-Zeitraum" />
                                             <ComboBox
+                                                AutomationProperties.Name="Sessions-Zeitraum"
                                                 x:Name="GlobalSearchTimeFilter"
                                                 HorizontalAlignment="Stretch"
                                                 SelectedIndex="0"
@@ -311,6 +313,7 @@
                     <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="16">
                         <Grid Width="42" Height="42">
                             <Button
+                                AutomationProperties.Name="Benachrichtigungen"
                                 Width="42"
                                 Height="42"
                                 Padding="0"
@@ -330,6 +333,7 @@
                                                 <TextBlock VerticalAlignment="Center" FontSize="14" FontWeight="SemiBold" Text="Benachrichtigungen" />
                                                 <Button
                                                     x:Name="ClearAllNotificationsButton"
+                                                    AutomationProperties.Name="Alle löschen"
                                                     Grid.Column="1"
                                                     Padding="10,4"
                                                     Click="ClearAllNotifications_Click"
@@ -384,6 +388,7 @@
                                                                 Click="DeleteNotification_Click"
                                                                 PointerPressed="DeleteNotification_PointerPressed"
                                                                 Tag="{x:Bind Id}"
+                                                                AutomationProperties.Name="Benachrichtigung löschen"
                                                                 ToolTipService.ToolTip="Benachrichtigung löschen">
                                                                 <FontIcon FontSize="11" Foreground="{ThemeResource YFMutedBrush}" Glyph="&#xE711;" />
                                                             </Button>
@@ -411,6 +416,7 @@
                                 Visibility="Collapsed" />
                         </Grid>
                         <Button
+                            AutomationProperties.Name="Profil bearbeiten"
                             Padding="6,4,12,4"
                             Background="{ThemeResource YFOutlineButtonBackgroundBrush}"
                             BorderBrush="{ThemeResource YFStrokeBrush}"

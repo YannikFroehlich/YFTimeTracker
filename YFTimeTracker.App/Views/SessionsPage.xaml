@@ -35,13 +35,13 @@
                     VerticalAlignment="Center"
                     Orientation="Horizontal"
                     Spacing="9">
-                    <Button Command="{Binding ExportCsvCommand}" IsEnabled="{Binding IsExportEnabled}" Style="{StaticResource YFOutlineButtonStyle}">
+                    <Button AutomationProperties.Name="Als CSV exportieren" Command="{Binding ExportCsvCommand}" IsEnabled="{Binding IsExportEnabled}" Style="{StaticResource YFOutlineButtonStyle}">
                         <StackPanel Orientation="Horizontal" Spacing="8">
                             <FontIcon FontSize="13" Glyph="&#xE896;" />
                             <TextBlock Text="Als CSV exportieren" />
                         </StackPanel>
                     </Button>
-                    <Button Command="{Binding NewSessionCommand}" Style="{StaticResource YFAccentButtonStyle}">
+                    <Button AutomationProperties.Name="Session hinzufügen" Command="{Binding NewSessionCommand}" Style="{StaticResource YFAccentButtonStyle}">
                         <StackPanel Orientation="Horizontal" Spacing="8">
                             <FontIcon FontSize="13" Glyph="&#xE710;" />
                             <TextBlock Text="Session hinzufügen" />
@@ -135,6 +135,7 @@
                         Style="{StaticResource YFTextBoxStyle}"
                         Text="{Binding SearchText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
                     <ComboBox
+                        AutomationProperties.Name="Spiel filtern"
                         x:Name="GameFilterBox"
                         Grid.Column="1"
                         HorizontalAlignment="Stretch"
@@ -143,6 +144,7 @@
                         PlaceholderText="Alle Spiele"
                         SelectedItem="{Binding SelectedGameFilter, Mode=TwoWay}" />
                     <ComboBox
+                        AutomationProperties.Name="Zeitraum"
                         x:Name="PeriodFilterBox"
                         Grid.Column="2"
                         HorizontalAlignment="Stretch"
@@ -151,7 +153,7 @@
                         SelectedItem="{Binding SelectedPeriod, Mode=TwoWay}" />
                     <StackPanel x:Name="FilterButtons" Grid.Column="3" Orientation="Horizontal" Spacing="6">
                         <Button Command="{Binding ClearFiltersCommand}" Style="{StaticResource YFOutlineButtonStyle}" Content="Zurücksetzen" />
-                        <Button Width="42" Command="{Binding RefreshCommand}" Style="{StaticResource YFIconButtonStyle}" ToolTipService.ToolTip="Sessions aktualisieren">
+                        <Button Width="42" Command="{Binding RefreshCommand}" Style="{StaticResource YFIconButtonStyle}" AutomationProperties.Name="Sessions aktualisieren" ToolTipService.ToolTip="Sessions aktualisieren">
                             <FontIcon FontSize="13" Glyph="&#xE72C;" />
                         </Button>
                     </StackPanel>
@@ -183,6 +185,7 @@
                             </StackPanel>
                             <StackPanel HorizontalAlignment="Right" VerticalAlignment="Top" Orientation="Horizontal" Spacing="9">
                                 <ComboBox
+                                    AutomationProperties.Name="Gerät filtern"
                                     x:Name="DeviceFilterBox"
                                     MinWidth="170"
                                     DisplayMemberPath="Name"
@@ -290,10 +293,12 @@
                                     <RowDefinition Height="Auto" />
                                 </Grid.RowDefinitions>
                                 <DatePicker
+                                    AutomationProperties.Name="Startdatum"
                                     HorizontalAlignment="Stretch"
                                     Date="{Binding EditorStartDate, Mode=TwoWay}"
                                     IsEnabled="{Binding EditorFieldsEnabled}" />
                                 <TimePicker
+                                    AutomationProperties.Name="Startzeit"
                                     Grid.Row="1"
                                     HorizontalAlignment="Stretch"
                                     ClockIdentifier="24HourClock"
@@ -311,10 +316,12 @@
                                     <RowDefinition Height="Auto" />
                                 </Grid.RowDefinitions>
                                 <DatePicker
+                                    AutomationProperties.Name="Enddatum"
                                     HorizontalAlignment="Stretch"
                                     Date="{Binding EditorEndDate, Mode=TwoWay}"
                                     IsEnabled="{Binding EditorFieldsEnabled}" />
                                 <TimePicker
+                                    AutomationProperties.Name="Endzeit"
                                     Grid.Row="1"
                                     HorizontalAlignment="Stretch"
                                     ClockIdentifier="24HourClock"
@@ -357,6 +364,7 @@
                         <TextBlock Grid.Column="1" Style="{StaticResource YFMutedTextStyle}" Text="{Binding StatusMessage}" TextWrapping="Wrap" />
                     </Grid>
                     <Button
+                        AutomationProperties.Name="Ordner öffnen"
                         Grid.Column="1"
                         Padding="10,6"
                         Command="{Binding OpenExportFolderCommand}"

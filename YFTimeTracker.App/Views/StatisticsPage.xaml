@@ -49,17 +49,18 @@
                     Orientation="Horizontal"
                     Spacing="9">
                     <ComboBox
+                        AutomationProperties.Name="Zeitraum"
                         Width="150"
                         DisplayMemberPath="Label"
                         ItemsSource="{Binding Periods}"
                         SelectedItem="{Binding SelectedPeriod, Mode=TwoWay}" />
-                    <Button Command="{Binding RefreshCommand}" Style="{StaticResource YFOutlineButtonStyle}">
+                    <Button AutomationProperties.Name="Aktualisieren" Command="{Binding RefreshCommand}" Style="{StaticResource YFOutlineButtonStyle}">
                         <StackPanel Orientation="Horizontal" Spacing="8">
                             <FontIcon FontSize="13" Glyph="&#xE72C;" />
                             <TextBlock Text="Aktualisieren" />
                         </StackPanel>
                     </Button>
-                    <Button Command="{Binding ExportCsvCommand}" IsEnabled="{Binding IsExportEnabled}" Style="{StaticResource YFOutlineButtonStyle}">
+                    <Button AutomationProperties.Name="Als CSV exportieren" Command="{Binding ExportCsvCommand}" IsEnabled="{Binding IsExportEnabled}" Style="{StaticResource YFOutlineButtonStyle}">
                         <StackPanel Orientation="Horizontal" Spacing="8">
                             <FontIcon FontSize="13" Glyph="&#xE896;" />
                             <TextBlock Text="Als CSV exportieren" />
@@ -528,6 +529,7 @@
                             <TextBlock Margin="0,4,0,0" Style="{StaticResource YFMutedTextStyle}" Text="{Binding CalendarDescriptionText}" />
                         </StackPanel>
                         <ComboBox
+                            AutomationProperties.Name="Jahr der Kalender-Heatmap"
                             Grid.Column="1"
                             Width="104"
                             VerticalAlignment="Center"
@@ -609,15 +611,15 @@
 
                     <StackPanel Grid.Row="3" Margin="0,13,0,0" HorizontalAlignment="Right" Orientation="Horizontal" Spacing="6">
                         <TextBlock VerticalAlignment="Center" Style="{StaticResource YFMutedTextStyle}" Text="0" />
-                        <Border Width="12" Height="12" Background="#1F9AA8BF" CornerRadius="3" />
+                        <Border Width="12" Height="12" Background="#1F9D9A91" CornerRadius="3" />
                         <TextBlock VerticalAlignment="Center" Style="{StaticResource YFMutedTextStyle}" Text="&lt; 1 h" />
-                        <Border Width="12" Height="12" Background="#33387BFF" CornerRadius="3" />
+                        <Border Width="12" Height="12" Background="#38FF6A2B" CornerRadius="3" />
                         <TextBlock VerticalAlignment="Center" Style="{StaticResource YFMutedTextStyle}" Text="1–2 h" />
-                        <Border Width="12" Height="12" Background="#66387BFF" CornerRadius="3" />
+                        <Border Width="12" Height="12" Background="#73FF6A2B" CornerRadius="3" />
                         <TextBlock VerticalAlignment="Center" Style="{StaticResource YFMutedTextStyle}" Text="2–4 h" />
-                        <Border Width="12" Height="12" Background="#99387BFF" CornerRadius="3" />
+                        <Border Width="12" Height="12" Background="#B3FF6A2B" CornerRadius="3" />
                         <TextBlock VerticalAlignment="Center" Style="{StaticResource YFMutedTextStyle}" Text="4 h+" />
-                        <Border Width="12" Height="12" Background="#387BFF" CornerRadius="3" />
+                        <Border Width="12" Height="12" Background="#FF6A2B" CornerRadius="3" />
                     </StackPanel>
                 </Grid>
             </Border>
@@ -731,6 +733,7 @@
                         <TextBlock Grid.Column="1" Style="{StaticResource YFMutedTextStyle}" Text="{Binding StatusMessage}" TextWrapping="Wrap" />
                     </Grid>
                     <Button
+                        AutomationProperties.Name="Ordner öffnen"
                         Grid.Column="1"
                         Padding="10,6"
                         Command="{Binding OpenExportFolderCommand}"
