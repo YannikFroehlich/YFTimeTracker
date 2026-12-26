@@ -836,7 +836,8 @@ as $get_discover$
         group by yf_private.game_key(s.game_name)
     ),
     last_played as (
-        select distinct on (user_id) user_id, game_name, ended_at_utc
+        -- Ohne show_games bleibt der Spieler unter "Zuletzt aktiv", aber ohne Spielnamen.
+        select distinct on (user_id) user_id, case when show_games then game_name end as game_name, ended_at_utc
         from yf_private.public_sessions
         where show_activity
         order by user_id, ended_at_utc desc
