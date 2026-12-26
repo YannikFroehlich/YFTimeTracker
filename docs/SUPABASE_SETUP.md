@@ -164,7 +164,7 @@ die Website:
 | Schalter aus | Wirkung für alle außer dem Eigentümer |
 |---|---|
 | `show_in_leaderboards` | fehlt in den Bestenlisten und in den Ranglisten der Spieleseiten |
-| `show_games` | Profil ohne Spieleliste (`games` ist `null`), fehlt in den Ranglisten der Spieleseiten |
+| `show_games` | Profil ohne Spieleliste (`games` ist `null`), fehlt in den Ranglisten der Spieleseiten, unter „Zuletzt aktiv“ ohne Spielnamen (`game` ist `null`) |
 | `show_activity` | Profil ohne Tagesverlauf und Zeitpunkte (`daily`, `last_played_at` sind `null`), fehlt unter „Zuletzt aktiv“ und in allen Tagesverläufen; „zuletzt gespielt“ der Spieleliste berücksichtigt es nicht |
 
 Summen wie Spielerzahl, Gesamtzeit und beliebte Spiele zählen weiter alle
